@@ -1,0 +1,14 @@
+{
+  "name": "personal-growth-frontend",
+  "version": "1.0.0",
+  "description": "A small website for tracking personal growth",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.5.3"
+  },
+  "private": true
+}
